@@ -3,7 +3,7 @@
 
 package:
   name: r-jcolors
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a75830e6e81b7328d09bd79aa5cec728e51c68f366906e66c23f7f83b7ea3c8f
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
